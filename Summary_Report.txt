@@ -1,0 +1,8 @@
+====== DATA SUMMARY INSIGHTS ======
+
+ Most active dataset update year: 2014
+Most frequent source organization: Rat Genome Database
+ Most frequent author(s): Regina Cencic; Christina Mayer; Maria Juliano; Luiz Juliano; Robert Konrat; Georg Kontaxis; Tim Skern
+Average paper title length: 13.9 words
+
+ Summary complete!
